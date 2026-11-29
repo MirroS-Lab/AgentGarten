@@ -54,6 +54,7 @@ conditions in three stages:
 
 ## News
 
+- [2026/11/29] Released the bidirectional teacher and pre-distillation causal checkpoints on [Hugging Face](https://huggingface.co/MirroS-Lab/AgentGarten-renderer).
 - [2026/10/08] AgentGarten technical report and [MirroS blog](https://mirros.ai/blog/worlds-for-evolving-agents) released.
 - [2026/10/08] Training and inference code of the neural renderer released.
 
